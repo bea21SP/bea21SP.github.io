@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;  /* Centraliza horizontalmente */
+    align-items: center;    /* Centraliza verticalmente */
+    height: 100vh;       /* Altura total da viewport */
+    background-image: url('fundo-de-dia-das-maes-desenhado-a-mao_23-2149349745.avif');
+    background-size: cover;  /* Cobre toda a área do body */
+    background-position: center center;     
+    font-family: "Momo Signature", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cartao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;              /* Espaçamento entre os cartões */
+    background-color: antiquewhite;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+img{
+    width: 200px;          /* Define largura */
+    height: 150px;         /* Define altura */
+    border-radius: 40%;
+    object-fit: cover;
+    background-color: antiquewhite;
+}
+
+.icone {
+    border-radius: 50%;    /* Deixa totalmente arredondada (círculo) */
+    width: 40px;          /* Define largura */
+    height: 40px;         /* Define altura */
+    margin: 10px;
+}
+
+.icone:hover {
+    filter: brightness(0.8);
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 10px;              /* Espaçamento entre os ícones */
+}
+
+
